@@ -1,0 +1,6 @@
+# MacOS
+.DS_Store
+
+# Data Directories (if you ever use bind mounts instead of docker named volumes)
+n8n_data/
+postgres_data/
